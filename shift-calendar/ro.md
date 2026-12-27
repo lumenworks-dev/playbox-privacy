@@ -63,6 +63,7 @@ Pentru furnizarea funcțiilor, dispozitivul poate stoca:
 - numărul partidelor, scorurile, recordurile, progresul și setările audio ale mini-jocurilor
 - starea și expirarea beneficiilor de eliminare a reclamelor
 - starea internă pentru intervalele reclamelor interstițiale și beneficiile reclamelor cu recompensă
+- opțiunea de afișare a vremii în calendar, orașul ales și memoria cache a prognozei pe termen scurt
 
 La activarea Programului familial, pot fi trimise și stocate în Firebase:
 
@@ -90,6 +91,7 @@ Aplicația prelucrează informațiile pentru:
 - prevenirea erorilor și stabilitatea serviciului
 - partajarea datelor de program selectate cu familia sau cunoscuții și afișarea programelor primite
 - autentificarea și ștergerea conturilor de partajare, prevenirea abuzurilor și sincronizarea datelor
+- afișarea prognozei meteo pe termen scurt pentru orașul selectat
 
 ## 3. Permisiunile Aplicației
 
@@ -173,12 +175,14 @@ Aplicația poate utiliza:
 - Firebase Authentication, Firestore, App Check și Hosting: autentificare opțională, stocare și transfer al programelor partajate, prevenirea abuzurilor, pagină de invitație și ștergere de cont
 - Google User Messaging Platform: consimțământ publicitar și opțiuni de confidențialitate
 - furnizorul calendarului dispozitivului: citirea sau scrierea evenimentelor numai pentru integrarea externă aleasă
+- MET Norway (Locationforecast 2.0): doar când activezi vremea în calendar și alegi un oraș, coordonatele fixe ale orașului ales, identificatorul/versiunea/contactul public al aplicației și adresa IP sunt trimise către servere din Oslo, Norvegia; locația dispozitivului, turele, notele, conturile și ID-urile publicitare nu sunt trimise
 
 Fiecare furnizor prelucrează informațiile după propria politică și propriile condiții.
 
 - Politica Google: https://policies.google.com/privacy
 - Informații despre reclame Google: https://policies.google.com/technologies/ads
 - Confidențialitate și securitate Firebase: https://firebase.google.com/support/privacy
+- Politica de confidențialitate MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Păstrarea și ștergerea
 
@@ -224,6 +228,7 @@ Puteți gestiona date și permisiuni prin:
 - ștergerea datelor prin dezinstalare
 - gestionarea datelor conectate prin instrumentele contului Google, Drive și calendarului extern
 - modificarea câmpurilor divulgate, eliminarea relațiilor și ștergerea contului și datelor server în Aplicație sau pe site
+- dezactivarea vremii din Setări calendar pentru a opri solicitările externe și resetarea sau ștergerea datelor aplicației pentru a elimina memoria cache meteo (opțiunea și orașul pot fi incluse în backup, însă memoria cache temporară este exclusă)
 
 ## 13. Modificări ale politicii
 

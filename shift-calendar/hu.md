@@ -63,6 +63,7 @@ A funkciókhoz az eszközön tárolhatók:
 - minijátékok játékalkalmai, pontszámai, rekordjai, előrehaladása és hangbeállításai
 - hirdetésmentességi kedvezmények állapota és lejárata
 - közbeiktatott hirdetések időközét és jutalmazott hirdetések kedvezményeit meghatározó belső állapot
+- opcionális naptári időjárás-megjelenítési beállítás, kiválasztott város és rövid távú előrejelzési gyorsítótár
 
 A Családi beosztás bekapcsolásakor Firebase-be továbbíthatók és ott tárolhatók:
 
@@ -90,6 +91,7 @@ Az Alkalmazás az adatokat a következőkhöz kezeli:
 - hibamegelőzés és stabil szolgáltatás
 - kiválasztott beosztás megosztása családdal vagy ismerősökkel, fogadott beosztások megjelenítése
 - megosztási fiókok hitelesítése és törlése, visszaélés-megelőzés és szinkronizálás
+- rövid távú időjárás-előrejelzés megjelenítése a kiválasztott városhoz
 
 ## 3. Engedélyek
 
@@ -173,12 +175,14 @@ Használható szolgáltatások:
 - Firebase Authentication, Firestore, App Check és Hosting: opcionális családi bejelentkezés, megosztott adatok tárolása és átvitele, visszaélés-megelőzés, meghívó- és fióktörlési oldal
 - Google User Messaging Platform: hirdetési hozzájárulás és adatvédelmi választások
 - eszköz naptárszolgáltatója: eseményolvasás vagy -írás csak a választott külső funkcióhoz
+- MET Norway (Locationforecast 2.0): kizárólag a naptári időjárás bekapcsolása és város választása esetén továbbítódnak a választott város rögzített koordinátái, az app azonosítója/verziója/nyilvános elérhetősége és az IP-cím az oslói (Norvégia) szerverekre; az eszköz helyzete, a beosztás, a jegyzetek, a fiókok és a hirdetési azonosítók nem továbbítódnak
 
 Minden szolgáltató saját adatvédelmi szabályai és feltételei szerint kezel adatokat.
 
 - Google adatvédelem: https://policies.google.com/privacy
 - Google hirdetési információk: https://policies.google.com/technologies/ads
 - Firebase adatvédelem és biztonság: https://firebase.google.com/support/privacy
+- MET Norway adatvédelmi tájékoztató: https://www.met.no/en/About-us/privacy
 
 ## 9. Megőrzés és törlés
 
@@ -224,6 +228,7 @@ Adatok és engedélyek kezelhetők:
 - adatok törlésével az Alkalmazás eltávolításakor
 - kapcsolt adatok kezelésével Google-fiók-, Drive- és külső naptáreszközökben
 - megosztott mezők változtatásával, kapcsolatok, fiók és szerveradatok törlésével az Alkalmazásban vagy törlési oldalon
+- az időjárás kikapcsolása a Naptár beállításaiban a külső lekérdezések leállításához, illetve az alkalmazás adatainak visszaállítása vagy törlése a gyorsítótár eltávolításához (a beállítás és a város mentésbe kerülhet, az ideiglenes előrejelzési gyorsítótár nem)
 
 ## 13. A tájékoztató változása
 

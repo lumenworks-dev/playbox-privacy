@@ -63,6 +63,7 @@ To provide App features, the following information may be stored on your device:
 - minigame play counts, scores, high scores, progress, and audio settings
 - the status and expiry time of ad-removal benefits
 - internal state used to determine interstitial-ad intervals and rewarded-ad benefits
+- optional calendar weather display preference, selected city setting, and short-term forecast cache
 
 If you enable Family Schedule, the following information may be transmitted to and stored in Firebase:
 
@@ -90,6 +91,7 @@ The App processes the information described above to:
 - prevent errors and maintain service stability
 - share selected schedule information with family or acquaintances and display schedules shared with you
 - authenticate sharing accounts, prevent abuse, synchronize data, and delete sharing accounts
+- display short-term weather forecasts for the city you choose
 
 ## 3. App permissions
 
@@ -173,12 +175,14 @@ The App may use the following third-party services:
 - Firebase Authentication, Firestore, App Check, and Hosting: optional Family Schedule sign-in, shared-data storage and transfer, abuse prevention, invitation landing, and account-deletion page
 - Google User Messaging Platform: advertising consent and privacy-choice management
 - device calendar provider: reading or writing events only for the external-calendar feature you choose
+- MET Norway (Locationforecast 2.0): only when you turn on calendar weather and choose a city, the fixed coordinates of the selected city, app identifier/version/public contact header, and connecting IP address are sent to servers in Oslo, Norway; device location, work schedules, notes, accounts, and advertising IDs are not sent
 
 Each provider processes information under its own privacy policy and terms.
 
 - Google Privacy Policy: https://policies.google.com/privacy
 - Google advertising information: https://policies.google.com/technologies/ads
 - Firebase privacy and security information: https://firebase.google.com/support/privacy
+- MET Norway Privacy Policy: https://www.met.no/en/About-us/privacy
 
 ## 9. Retention and deletion
 
@@ -224,6 +228,7 @@ You can manage your data and permissions by:
 - deleting App data by uninstalling the App
 - managing connected data through Google Account, Google Drive, and external-calendar tools
 - changing Family Schedule disclosure settings, removing sharing relationships, and deleting the sharing account and server data in the App or on the deletion website
+- turn off weather display in Calendar Settings to stop external forecast requests, or reset/clear App data to remove forecast cache (the toggle and selected city may be included in backups, while volatile forecast cache is excluded)
 
 ## 13. Changes to this policy
 

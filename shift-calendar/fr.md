@@ -63,6 +63,7 @@ Les informations suivantes peuvent être conservées sur votre appareil pour fou
 - nombre de parties, scores, meilleurs scores, progression et paramètres audio des mini-jeux
 - état et date d'expiration des avantages de suppression des publicités
 - état interne déterminant les intervalles des annonces interstitielles et les avantages des annonces avec récompense
+- préférence facultative d'affichage météo dans le calendrier, ville sélectionnée et cache de prévisions à court terme
 
 Si vous activez Planning familial, les informations suivantes peuvent être transmises à Firebase et y être conservées :
 
@@ -90,6 +91,7 @@ L'Application traite ces informations pour :
 - prévenir les erreurs et maintenir la stabilité du service
 - partager les informations de planning sélectionnées avec des proches et afficher les plannings partagés avec vous
 - authentifier les comptes de partage, prévenir les abus, synchroniser les données et supprimer ces comptes
+- afficher les prévisions météorologiques à court terme pour la ville choisie
 
 ## 3. Autorisations de l'Application
 
@@ -173,12 +175,14 @@ L'Application peut utiliser :
 - Firebase Authentication, Firestore, App Check et Hosting : connexion facultative au Planning familial, stockage et transfert des données partagées, prévention des abus, page d'invitation et page de suppression de compte
 - Google User Messaging Platform : consentement publicitaire et choix de confidentialité
 - fournisseur de calendrier de l'appareil : lecture ou écriture d'événements uniquement pour l'intégration externe choisie
+- MET Norway (Locationforecast 2.0) : uniquement si vous activez la météo du calendrier et choisissez une ville, les coordonnées fixes de cette ville, l'identifiant/version/contact public de l'app et votre adresse IP sont transmis à des serveurs situés à Oslo (Norvège) ; la position de l'appareil, les horaires, notes, comptes et identifiants publicitaires ne sont pas transmis
 
 Chaque fournisseur traite les informations selon ses propres règles de confidentialité et conditions.
 
 - Confidentialité Google : https://policies.google.com/privacy
 - Informations publicitaires Google : https://policies.google.com/technologies/ads
 - Confidentialité et sécurité Firebase : https://firebase.google.com/support/privacy
+- Politique de confidentialité de MET Norway : https://www.met.no/en/About-us/privacy
 
 ## 9. Conservation et suppression
 
@@ -224,6 +228,7 @@ Vous pouvez gérer données et autorisations en :
 - supprimant les données de l'Application par désinstallation
 - gérant les données connectées avec les outils du compte Google, de Google Drive et du calendrier externe
 - modifiant les champs de Planning familial divulgués, retirant les relations et supprimant le compte et les données serveur dans l'Application ou sur le site de suppression
+- désactiver l'affichage météo dans les réglages du calendrier pour arrêter les requêtes externes et réinitialiser ou effacer les données de l'app pour supprimer le cache météo (le réglage et la ville choisie peuvent figurer dans les sauvegardes, mais le cache temporaire en est exclu)
 
 ## 13. Modifications de la politique
 

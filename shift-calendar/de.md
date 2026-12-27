@@ -63,6 +63,7 @@ Zur Bereitstellung der Funktionen können folgende Informationen auf Ihrem Gerä
 - Anzahl der Minispielrunden, Punkte, Bestleistungen, Fortschritt und Audioeinstellungen
 - Status und Ablaufzeit von Vorteilen zur Werbeentfernung
 - interner Zustand zur Bestimmung von Abständen zwischen Interstitial-Anzeigen und Vorteilen aus belohnter Werbung
+- optionale Einstellung zur Wetteranzeige im Kalender, gewählter Ort und kurzfristiger Vorhersage-Cache
 
 Bei Aktivierung des Familienplans können folgende Informationen an Firebase übertragen und dort gespeichert werden:
 
@@ -90,6 +91,7 @@ Die App verarbeitet diese Informationen, um:
 - Fehler zu vermeiden und einen stabilen Dienst zu gewährleisten
 - ausgewählte Plandaten mit Familie oder Bekannten zu teilen und mit Ihnen geteilte Pläne anzuzeigen
 - Freigabekonten zu authentifizieren, Missbrauch zu verhindern, Daten zu synchronisieren und Freigabekonten zu löschen
+- Anzeige kurzfristiger Wettervorhersagen für den von Ihnen gewählten Ort
 
 ## 3. App-Berechtigungen
 
@@ -173,12 +175,14 @@ Die App kann folgende Dienste nutzen:
 - Firebase Authentication, Firestore, App Check und Hosting: optionale Familienplan-Anmeldung, Speicherung und Übertragung geteilter Daten, Missbrauchsverhinderung, Einladungsseite und Kontolöschungsseite
 - Google User Messaging Platform: Werbeeinwilligung und Datenschutzoptionen
 - Kalenderanbieter des Geräts: Lesen oder Schreiben von Terminen ausschließlich für Ihre gewählte Kalenderfunktion
+- MET Norway (Locationforecast 2.0): Nur wenn Sie die Wetteranzeige im Kalender aktivieren und eine Stadt wählen, werden die festen Koordinaten der gewählten Stadt, App-Kennung/Version/öffentlicher Kontakt sowie Ihre IP-Adresse an Server in Oslo (Norwegen) übermittelt; Gerätestandort, Schichtpläne, Notizen, Konten und Werbe-IDs werden nicht übermittelt
 
 Jeder Anbieter verarbeitet Informationen gemäß seinen eigenen Datenschutzrichtlinien und Bedingungen.
 
 - Google-Datenschutzerklärung: https://policies.google.com/privacy
 - Informationen zu Google-Werbung: https://policies.google.com/technologies/ads
 - Firebase-Datenschutz und Sicherheit: https://firebase.google.com/support/privacy
+- Datenschutzerklärung von MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Aufbewahrung und Löschung
 
@@ -224,6 +228,7 @@ Sie können Ihre Daten und Berechtigungen verwalten, indem Sie:
 - App-Daten durch Deinstallation löschen
 - verbundene Daten über Google-Konto-, Google-Drive- und externe Kalenderwerkzeuge verwalten
 - Familienplan-Freigaben ändern, Beziehungen entfernen und Freigabekonto sowie Serverdaten in der App oder auf der Löschwebsite löschen
+- Wetteranzeige in den Kalendereinstellungen deaktivieren, um externe Abrufe zu beenden, und den Cache durch Zurücksetzen oder Löschen der App-Daten entfernen (Schalter und gewählte Stadt können im Backup enthalten sein, der flüchtige Vorhersage-Cache ist ausgeschlossen)
 
 ## 13. Änderungen dieser Erklärung
 

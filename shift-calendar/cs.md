@@ -63,6 +63,7 @@ Pro poskytování funkcí lze v zařízení ukládat:
 - počty her, skóre, rekordy, postup a nastavení zvuku miniher
 - stav a konec platnosti výhod odstranění reklam
 - interní stav určující intervaly celoobrazovkových reklam a výhody reklam s odměnou
+- volitelné nastavení zobrazení počasí v kalendáři, vybrané město a mezipaměť krátkodobé předpovědi
 
 Po zapnutí Rodinného rozvrhu lze do Firebase přenášet a ukládat:
 
@@ -90,6 +91,7 @@ Aplikace zpracovává informace pro:
 - předcházení chybám a stabilitu služby
 - sdílení vybraných rozvrhů s rodinou či známými a zobrazení přijatých rozvrhů
 - ověřování a mazání účtů sdílení, prevenci zneužití a synchronizaci dat
+- zobrazování krátkodobé předpovědi počasí pro vámi zvolené město
 
 ## 3. Oprávnění Aplikace
 
@@ -173,12 +175,14 @@ Aplikace může používat:
 - Firebase Authentication, Firestore, App Check a Hosting: volitelné přihlášení, uložení a přenos rodinných rozvrhů, prevence zneužití, stránka pozvánky a odstranění účtu
 - Google User Messaging Platform: reklamní souhlas a volby soukromí
 - poskytovatel kalendáře zařízení: čtení či zápis událostí jen pro zvolenou externí integraci
+- MET Norway (Locationforecast 2.0): pouze když zapnete počasí v kalendáři a vyberete město, jsou na servery v Oslu (Norsko) odesílány pevné souřadnice zvoleného města, identifikátor/verze/veřejný kontakt aplikace a vaše IP adresa; poloha zařízení, směny, poznámky, účty ani reklamní ID se neodesílají
 
 Každý poskytovatel zpracovává data podle vlastních zásad a podmínek.
 
 - Zásady Google: https://policies.google.com/privacy
 - Informace o reklamě Google: https://policies.google.com/technologies/ads
 - Soukromí a zabezpečení Firebase: https://firebase.google.com/support/privacy
+- Zásady ochrany osobních údajů MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Uchování a odstranění
 
@@ -224,6 +228,7 @@ Data a oprávnění spravujete:
 - smazáním dat odinstalací
 - správou propojených dat nástroji účtu Google, Drive a externího kalendáře
 - změnou sdílených položek, odstraněním vztahů, účtu a serverových dat v Aplikaci nebo na webu pro mazání
+- vypnutí počasí v Nastavení kalendáře pro ukončení externích dotazů a reset nebo vymazání dat aplikace pro odstranění mezipaměti předpovědi (volba a město mohou být součástí zálohy, ale dočasná mezipaměť je vyloučena)
 
 ## 13. Změny zásad
 

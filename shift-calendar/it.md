@@ -63,6 +63,7 @@ Per fornire le funzioni, sul dispositivo possono essere conservati:
 - numero di partite, punteggi, record, progressi e impostazioni audio dei minigiochi
 - stato e scadenza dei vantaggi di rimozione della pubblicità
 - stato interno per determinare gli intervalli degli annunci interstitial e i vantaggi degli annunci con premio
+- preferenza facoltativa di visualizzazione meteo nel calendario, città scelta e cache delle previsioni a breve termine
 
 Se attivi Calendario familiare, possono essere trasmessi a Firebase e conservati:
 
@@ -90,6 +91,7 @@ L'App tratta i dati per:
 - prevenire errori e mantenere stabile il servizio
 - condividere i dati di calendario selezionati con familiari o conoscenti e mostrare quelli ricevuti
 - autenticare e cancellare gli account di condivisione, prevenire abusi e sincronizzare dati
+- mostrare le previsioni meteo a breve termine per la città selezionata
 
 ## 3. Autorizzazioni dell'App
 
@@ -173,12 +175,14 @@ L'App può utilizzare:
 - Firebase Authentication, Firestore, App Check e Hosting: accesso facoltativo ai calendari familiari, conservazione e trasferimento dei dati condivisi, prevenzione degli abusi, pagina di invito e di cancellazione account
 - Google User Messaging Platform: consenso pubblicitario e scelte di privacy
 - fornitore di calendario del dispositivo: lettura o scrittura di eventi solo per l'integrazione esterna scelta
+- MET Norway (Locationforecast 2.0): solo quando attivi il meteo nel calendario e scegli una città, le coordinate fisse della città selezionata, l'identificatore/versione/contatto pubblico dell'app e il tuo indirizzo IP vengono inviati ai server di Oslo (Norvegia); posizione del dispositivo, turni, note, account e ID pubblicitari non vengono inviati
 
 Ogni fornitore tratta i dati secondo le proprie politiche e condizioni.
 
 - Privacy Google: https://policies.google.com/privacy
 - Informazioni sulla pubblicità Google: https://policies.google.com/technologies/ads
 - Privacy e sicurezza Firebase: https://firebase.google.com/support/privacy
+- Informativa sulla privacy di MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Conservazione e cancellazione
 
@@ -224,6 +228,7 @@ Puoi gestire dati e autorizzazioni:
 - eliminando i dati con la disinstallazione
 - gestendo i dati collegati tramite strumenti dell'account Google, Google Drive e calendario esterno
 - cambiando i campi divulgati, rimuovendo relazioni e cancellando account e dati server dall'App o dal sito di cancellazione
+- disattivare il meteo nelle Impostazioni calendario per interrompere le richieste esterne e ripristinare o cancellare i dati dell'app per rimuovere la cache meteo (l'opzione e la città scelta possono essere incluse nei backup, mentre la cache temporanea è esclusa)
 
 ## 13. Modifiche all'informativa
 

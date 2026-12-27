@@ -63,6 +63,7 @@ Na urządzeniu mogą być przechowywane:
 - liczba rozgrywek, wyniki, rekordy, postęp i ustawienia dźwięku minigier
 - stan i termin wygaśnięcia korzyści usuwających reklamy
 - stan wewnętrzny określający odstępy reklam pełnoekranowych i korzyści reklam z nagrodą
+- opcjonalne ustawienie wyświetlania pogody w kalendarzu, wybrane miasto oraz pamięć podręczna krótkoterminowej prognozy
 
 Po włączeniu Harmonogramu rodzinnego do Firebase mogą być przesyłane i tam przechowywane:
 
@@ -90,6 +91,7 @@ Aplikacja przetwarza informacje, aby:
 - zapobiegać błędom i utrzymywać stabilność usługi
 - udostępniać wybrane dane rodzinie lub znajomym i wyświetlać otrzymane harmonogramy
 - uwierzytelniać i usuwać konta udostępniania, przeciwdziałać nadużyciom oraz synchronizować dane
+- wyświetlanie krótkoterminowej prognozy pogody dla wybranego miasta
 
 ## 3. Uprawnienia Aplikacji
 
@@ -173,12 +175,14 @@ Aplikacja może korzystać z:
 - Firebase Authentication, Firestore, App Check i Hosting: opcjonalne logowanie, przechowywanie i przesyłanie rodzinnych harmonogramów, zapobieganie nadużyciom, strona zaproszenia i usuwania konta
 - Google User Messaging Platform: zgody reklamowe i wybory prywatności
 - dostawcy kalendarza urządzenia: odczyt lub zapis zdarzeń wyłącznie dla wybranej integracji zewnętrznej
+- MET Norway (Locationforecast 2.0): tylko po włączeniu pogody w kalendarzu i wyborze miasta stałe współrzędne wybranego miasta, identyfikator/wersja/publiczny kontakt aplikacji oraz adres IP są przesyłane na serwery w Oslo (Norwegia); lokalizacja urządzenia, grafiki, notatki, konta ani identyfikatory reklamowe nie są przesyłane
 
 Każdy dostawca przetwarza dane według własnej polityki i warunków.
 
 - Polityka Google: https://policies.google.com/privacy
 - Reklamy Google: https://policies.google.com/technologies/ads
 - Prywatność i bezpieczeństwo Firebase: https://firebase.google.com/support/privacy
+- Polityka prywatności MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Przechowywanie i usuwanie
 
@@ -224,6 +228,7 @@ Możesz zarządzać danymi i uprawnieniami poprzez:
 - usunięcie danych przez odinstalowanie
 - zarządzanie powiązanymi danymi narzędziami konta Google, Drive i kalendarza zewnętrznego
 - zmianę ujawnianych pól rodzinnych, usunięcie relacji, konta i danych serwera w Aplikacji lub na stronie usuwania
+- wyłączenie pogody w Ustawieniach kalendarza, aby wstrzymać zapytania zewnętrzne, oraz zresetowanie lub wyczyszczenie danych aplikacji w celu usunięcia pamięci podręcznej prognozy (sam przełącznik i wybrane miasto mogą trafić do kopii zapasowej, natomiast tymczasowa pamięć podręczna jest wykluczona)
 
 ## 13. Zmiany polityki
 

@@ -63,6 +63,7 @@ Para proporcionar las funciones de la Aplicación, la siguiente información pue
 - número de partidas, puntuaciones, récords, progreso y ajustes de audio de los minijuegos
 - estado y fecha de vencimiento de los beneficios de eliminación de publicidad
 - estado interno usado para determinar los intervalos de anuncios intersticiales y los beneficios de anuncios recompensados
+- preferencia opcional de visualización del tiempo en el calendario, ciudad seleccionada y caché de previsión a corto plazo
 
 Al activar Horario familiar, Firebase puede almacenar identificadores de usuario, relaciones e invitaciones, política y revisión del uso compartido, zona horaria y marcas de tiempo; además de las fechas, tipos, orden, colores y horas de turnos, categorías y cantidades de asistencia, y datos de horas extra que usted elija compartir. Firebase App Check también puede tratar información técnica de integridad de la aplicación y del dispositivo para prevenir abusos. No se suben notas, salarios, estimaciones de pago, tarifas por hora, saldos de asistencia ni el contenido original de calendarios externos. Los documentos de relación no almacenan correos electrónicos ni URL de fotos.
 
@@ -83,6 +84,7 @@ La Aplicación trata la información descrita anteriormente para:
 - aplicar ajustes de funciones y políticas de funcionamiento
 - prevenir errores y mantener la estabilidad del servicio
 - compartir los datos de horario seleccionados, mostrar los horarios recibidos y gestionar invitaciones, relaciones y eliminación de la cuenta
+- mostrar previsiones meteorológicas a corto plazo de la ciudad elegida
 
 ## 3. Permisos de la Aplicación
 
@@ -166,12 +168,14 @@ La Aplicación puede utilizar los siguientes servicios de terceros:
 - Firebase Authentication, Firestore, App Check y Hosting: inicio de sesión opcional de Horario familiar, almacenamiento y transferencia de datos compartidos, prevención de abusos, invitaciones y página de eliminación de cuenta
 - Google User Messaging Platform: gestión del consentimiento publicitario y de las opciones de privacidad
 - proveedor de calendario del dispositivo: lectura o escritura de eventos solo para la función opcional de calendario externo
+- MET Norway (Locationforecast 2.0): solo cuando activas el tiempo en el calendario y eliges una ciudad, se envían a servidores en Oslo (Noruega) las coordenadas fijas de esa ciudad, el identificador/versión/contacto público de la app y tu dirección IP; no se envían la ubicación del dispositivo, turnos, notas, cuentas ni IDs de publicidad
 
 Cada proveedor trata la información conforme a su propia política de privacidad y condiciones.
 
 - Política de privacidad de Google: https://policies.google.com/privacy
 - Información sobre publicidad de Google: https://policies.google.com/technologies/ads
 - Información de privacidad y seguridad de Firebase: https://firebase.google.com/support/privacy
+- Política de privacidad de MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Conservación y eliminación
 
@@ -217,6 +221,7 @@ Puede gestionar sus datos y permisos de las siguientes formas:
 - eliminar los datos de la Aplicación al desinstalarla
 - gestionar los datos conectados mediante las herramientas de la cuenta de Google, Google Drive y el calendario externo
 - cambiar los campos compartidos, eliminar relaciones y borrar la cuenta y los datos del servidor de Horario familiar desde la Aplicación o la página web de eliminación
+- desactivar el tiempo en Ajustes del calendario para detener las consultas externas y restablecer o borrar los datos de la app para eliminar la caché meteorológica (la configuración elegida puede incluirse en copias de seguridad, pero la caché volátil se excluye)
 
 ## 13. Cambios en esta política
 

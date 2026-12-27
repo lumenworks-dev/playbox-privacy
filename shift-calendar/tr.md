@@ -63,6 +63,7 @@ Aile Takvimi hükümleri, özelliği sunan sürümlerde paylaşım hesabı bağl
 - mini oyun oynama sayıları, puanlar, rekorlar, ilerleme ve ses ayarları
 - reklam kaldırma avantajlarının durumu ve bitiş zamanı
 - geçiş reklamı aralıklarını ve ödüllü reklam avantajlarını belirleyen iç durum
+- isteğe bağlı takvim hava durumu ayarı, seçilen şehir ve kısa vadeli tahmin önbelleği
 
 Aile Takvimi etkinleştirildiğinde Firebase'e gönderilip saklanabilecek bilgiler:
 
@@ -90,6 +91,7 @@ Uygulama bilgileri şu amaçlarla işler:
 - hataları önlemek ve hizmeti kararlı tutmak
 - seçilmiş takvim verilerini aile veya tanıdıklarla paylaşmak ve alınan takvimleri göstermek
 - paylaşım hesaplarını doğrulamak ve silmek, kötüye kullanımı önlemek ve verileri eşitlemek
+- kullanıcının seçtiği şehir için kısa vadeli hava durumu tahminlerini göstermek
 
 ## 3. Uygulama izinleri
 
@@ -173,12 +175,14 @@ Kullanılabilecek hizmetler:
 - Firebase Authentication, Firestore, App Check ve Hosting: isteğe bağlı aile girişi, paylaşım verisi saklama ve aktarım, kötüye kullanım önleme, davet ve hesap silme sayfaları
 - Google User Messaging Platform: reklam onayı ve gizlilik seçimleri
 - cihaz takvim sağlayıcısı: yalnızca seçilen dış entegrasyon için etkinlik okuma/yazma
+- MET Norway (Locationforecast 2.0): yalnızca takvim hava durumunu açıp şehir seçtiğinizde, seçilen şehrin sabit koordinatları, uygulama kimliği/sürümü/herkese açık iletişim bilgisi ve IP adresiniz Oslo (Norveç) sunucularına iletilir; cihaz konumu, vardiya çizelgesi, notlar, hesaplar ve reklam kimlikleri gönderilmez
 
 Her sağlayıcı kendi gizlilik politikası ve koşullarıyla işler.
 
 - Google Gizlilik Politikası: https://policies.google.com/privacy
 - Google reklam bilgileri: https://policies.google.com/technologies/ads
 - Firebase gizlilik ve güvenlik: https://firebase.google.com/support/privacy
+- MET Norway Gizlilik Politikası: https://www.met.no/en/About-us/privacy
 
 ## 9. Saklama ve silme
 
@@ -224,6 +228,7 @@ Verileri ve izinleri şöyle yönetebilirsiniz:
 - kaldırarak cihaz verilerini silme
 - bağlı verileri Google hesabı, Drive ve dış takvim araçlarıyla yönetme
 - paylaşılan alanları değiştirme, ilişkileri kaldırma, hesabı ve sunucu verilerini Uygulama veya silme sitesinden silme
+- dış hava durumu isteklerini durdurmak için Takvim Ayarları'ndan hava durumunu kapatmak ve uygulama sıfırlama veya veri silme ile tahmin önbelleğini temizlemek (tercih ve seçili şehir yedeğe dahil edilebilir ancak geçici tahmin önbelleği hariç tutulur)
 
 ## 13. Politika değişiklikleri
 

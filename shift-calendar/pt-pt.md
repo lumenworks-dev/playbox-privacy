@@ -63,6 +63,7 @@ Para fornecer as funcionalidades da Aplicação, as seguintes informações pode
 - número de partidas, pontuações, recordes, progresso e definições de áudio dos minijogos
 - estado e data de validade dos benefícios de remoção de anúncios
 - estado interno usado para determinar intervalos de anúncios intersticiais e benefícios de anúncios com recompensa
+- preferência opcional de visualização da meteorologia no calendário, cidade selecionada e cache de previsão a curto prazo
 
 Ao ativar a Agenda Familiar, podem ser enviados e guardados no Firebase identificadores de utilizador, relações de partilha, identificadores de convites, política e valores de revisão, fuso horário e marcas temporais de sincronização. Incluem-se datas, tipos, ordem, cores e horas de turnos, categorias e quantidades de assiduidade e a existência de trabalho extraordinário; a duração exata só é enviada se ativada separadamente. O Firebase App Check pode tratar informações técnicas de integridade da aplicação e do dispositivo para prevenir abusos. Notas, salários, remunerações estimadas, valores horários, saldos de assiduidade e conteúdo original de calendários externos não são enviados. Os documentos de relação não guardam endereços de correio eletrónico nem URL de fotografias.
 
@@ -84,6 +85,7 @@ A Aplicação trata as informações descritas acima para:
 - prevenir erros e manter a estabilidade do serviço
 - partilhar dados selecionados com familiares ou conhecidos e mostrar agendas recebidas
 - autenticar contas de partilha, prevenir abusos, sincronizar dados e eliminar contas
+- apresentar previsões meteorológicas a curto prazo para a cidade escolhida
 
 ## 3. Permissões da Aplicação
 
@@ -167,12 +169,14 @@ A Aplicação pode usar os seguintes serviços de terceiros:
 - Firebase Authentication, Firestore, App Check e Hosting: início de sessão opcional da Agenda Familiar, armazenamento e transferência de dados partilhados, prevenção de abusos, convites e página de eliminação de conta
 - Google User Messaging Platform: gestão do consentimento de publicidade e das opções de privacidade
 - fornecedor de calendário do dispositivo: leitura ou escrita de eventos somente para a funcionalidade opcional de calendário externo
+- MET Norway (Locationforecast 2.0): apenas quando ativa a meteorologia no calendário e escolhe uma cidade, as coordenadas fixas dessa cidade, o identificador/versão/contacto público da app e o seu endereço IP são enviados para servidores em Oslo, Noruega; a localização do dispositivo, escalas, notas, contas e IDs de publicidade não são enviados
 
 Cada fornecedor trata informações de acordo com a sua própria política de privacidade e os seus termos.
 
 - Política de Privacidade do Google: https://policies.google.com/privacy
 - Informações sobre publicidade do Google: https://policies.google.com/technologies/ads
 - Informações sobre privacidade e segurança do Firebase: https://firebase.google.com/support/privacy
+- Política de privacidade do MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Retenção e eliminação
 
@@ -218,6 +222,7 @@ O utilizador pode gerir os seus dados e permissões das seguintes formas:
 - eliminar os dados da Aplicação ao desinstalá-la
 - gerir dados associados pelas ferramentas da conta do Google, do Google Drive e do calendário externo
 - alterar os campos partilhados, remover relações e eliminar a conta e os dados do servidor da Agenda Familiar na Aplicação ou na página web de eliminação
+- desativar a meteorologia nas Definições do calendário para interromper pedidos externos e repor ou limpar dados da app para eliminar a cache de previsão (a opção e a cidade escolhida podem constar na cópia de segurança, enquanto a cache temporária é excluída)
 
 
 ## 13. Alterações nesta política

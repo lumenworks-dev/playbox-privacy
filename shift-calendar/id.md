@@ -63,6 +63,7 @@ Untuk menyediakan fitur, informasi berikut dapat disimpan di perangkat:
 - jumlah permainan, skor, rekor, kemajuan, dan pengaturan audio gim mini
 - status dan waktu kedaluwarsa manfaat penghapusan iklan
 - status internal untuk menentukan jeda iklan interstisial dan manfaat iklan berhadiah
+- pengaturan opsional tampilan cuaca kalender, kota yang dipilih, dan cache prakiraan jangka pendek
 
 Jika Anda mengaktifkan Jadwal Keluarga, informasi berikut dapat dikirim ke dan disimpan di Firebase:
 
@@ -90,6 +91,7 @@ Aplikasi memproses informasi tersebut untuk:
 - mencegah kesalahan dan menjaga kestabilan layanan
 - membagikan informasi jadwal pilihan kepada keluarga atau kenalan dan menampilkan jadwal yang diterima
 - mengautentikasi akun berbagi, mencegah penyalahgunaan, menyinkronkan data, dan menghapus akun berbagi
+- menampilkan prakiraan cuaca jangka pendek untuk kota yang Anda pilih
 
 ## 3. Izin Aplikasi
 
@@ -173,12 +175,14 @@ Aplikasi dapat menggunakan:
 - Firebase Authentication, Firestore, App Check, dan Hosting: login Jadwal Keluarga opsional, penyimpanan dan pengiriman data berbagi, pencegahan penyalahgunaan, halaman undangan, dan halaman penghapusan akun
 - Google User Messaging Platform: persetujuan iklan dan pengelolaan pilihan privasi
 - penyedia kalender perangkat: membaca atau menulis acara hanya untuk integrasi eksternal yang dipilih
+- MET Norway (Locationforecast 2.0): hanya saat Anda mengaktifkan cuaca kalender dan memilih kota, koordinat tetap kota pilihan, pengenal/versi/kontak publik aplikasi, serta alamat IP Anda dikirim ke server di Oslo, Norwegia; lokasi perangkat, jadwal shift, catatan, akun, dan ID iklan tidak dikirim
 
 Setiap penyedia memproses informasi menurut kebijakan privasi dan ketentuannya sendiri.
 
 - Kebijakan Privasi Google: https://policies.google.com/privacy
 - Informasi iklan Google: https://policies.google.com/technologies/ads
 - Privasi dan keamanan Firebase: https://firebase.google.com/support/privacy
+- Kebijakan Privasi MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Penyimpanan dan penghapusan
 
@@ -224,6 +228,7 @@ Anda dapat mengelola data dan izin dengan:
 - menghapus data melalui pencopotan Aplikasi
 - mengelola data terhubung melalui alat akun Google, Google Drive, dan kalender eksternal
 - mengubah bidang Jadwal Keluarga yang dibagikan, menghapus hubungan, serta menghapus akun dan data server melalui Aplikasi atau situs penghapusan
+- mematikan tampilan cuaca di Pengaturan Kalender untuk menghentikan permintaan eksternal, serta mereset atau menghapus data aplikasi untuk menghapus cache prakiraan (pengaturan dan kota pilihan dapat masuk cadangan, sedangkan cache sementara dikecualikan)
 
 ## 13. Perubahan kebijakan
 

@@ -63,6 +63,7 @@ Hầu hết tính năng không cần tài khoản. Nếu chọn Lịch gia đìn
 - số lượt chơi, điểm, kỷ lục, tiến trình và âm thanh trò chơi nhỏ
 - trạng thái và thời điểm hết hạn quyền lợi bỏ quảng cáo
 - trạng thái nội bộ xác định khoảng cách quảng cáo xen kẽ và quyền lợi quảng cáo có thưởng
+- tùy chọn hiển thị thời tiết trên lịch, thành phố đã chọn và bộ nhớ đệm dự báo ngắn hạn
 
 Khi bật Lịch gia đình, Firebase có thể nhận và lưu:
 
@@ -90,6 +91,7 @@ Trừ khi chính sách nêu khác, thông tin phục vụ tính năng và không
 - ngăn lỗi và duy trì ổn định
 - chia sẻ thông tin lịch được chọn với gia đình hoặc người quen và hiển thị lịch nhận được
 - xác thực, xóa tài khoản chia sẻ, ngăn lạm dụng và đồng bộ dữ liệu
+- hiển thị dự báo thời tiết ngắn hạn cho thành phố bạn chọn
 
 ## 3. Quyền của Ứng dụng
 
@@ -173,12 +175,14 @@ Có thể sử dụng:
 - Firebase Authentication, Firestore, App Check và Hosting: đăng nhập gia đình tùy chọn, lưu và truyền dữ liệu chia sẻ, chống lạm dụng, trang lời mời và xóa tài khoản
 - Google User Messaging Platform: đồng ý quảng cáo và lựa chọn riêng tư
 - nhà cung cấp lịch thiết bị: đọc hoặc ghi sự kiện chỉ cho tích hợp ngoài được chọn
+- MET Norway (Locationforecast 2.0): chỉ khi bạn bật thời tiết lịch và chọn thành phố, tọa độ cố định của thành phố đã chọn, mã nhận dạng/phiên bản/liên hệ công khai của ứng dụng và địa chỉ IP mới được gửi tới máy chủ tại Oslo, Na Uy; vị trí thiết bị, lịch ca, ghi chú, tài khoản và ID quảng cáo không được gửi
 
 Mỗi nhà cung cấp xử lý theo chính sách và điều khoản riêng.
 
 - Quyền riêng tư Google: https://policies.google.com/privacy
 - Thông tin quảng cáo Google: https://policies.google.com/technologies/ads
 - Quyền riêng tư và bảo mật Firebase: https://firebase.google.com/support/privacy
+- Chính sách quyền riêng tư MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Lưu giữ và xóa
 
@@ -224,6 +228,7 @@ Quản lý dữ liệu và quyền bằng cách:
 - xóa dữ liệu bằng gỡ Ứng dụng
 - quản lý dữ liệu liên kết qua công cụ tài khoản Google, Drive và lịch ngoài
 - đổi trường chia sẻ, xóa quan hệ, tài khoản và dữ liệu máy chủ trong Ứng dụng hoặc trang xóa
+- tắt hiển thị thời tiết trong Cài đặt lịch để ngừng truy vấn bên ngoài và đặt lại hoặc xóa dữ liệu ứng dụng để xóa bộ nhớ đệm dự báo (cài đặt và thành phố đã chọn có thể nằm trong bản sao lưu, còn bộ nhớ đệm tạm thời bị loại trừ)
 
 ## 13. Thay đổi chính sách
 

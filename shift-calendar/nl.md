@@ -63,6 +63,7 @@ Voor de functies kunnen de volgende gegevens op uw apparaat worden bewaard:
 - aantallen gespeelde minigames, scores, records, voortgang en geluidsinstellingen
 - status en vervaltijd van voordelen voor advertentieverwijdering
 - interne status voor tussenpozen van interstitial-advertenties en voordelen van advertenties met beloning
+- optionele instelling voor weerweergave in de kalender, gekozen stad en tijdelijke weersverwachtingscache
 
 Bij inschakeling van Familieplanning kunnen naar Firebase worden verzonden en daar bewaard:
 
@@ -90,6 +91,7 @@ De App verwerkt de gegevens om:
 - fouten te voorkomen en de dienst stabiel te houden
 - gekozen roostergegevens met familie of bekenden te delen en ontvangen roosters te tonen
 - deelaccounts te authenticeren en te verwijderen, misbruik te voorkomen en gegevens te synchroniseren
+- korte-termijnweersverwachtingen tonen voor de door u gekozen stad
 
 ## 3. App-machtigingen
 
@@ -173,12 +175,14 @@ De App kan gebruikmaken van:
 - Firebase Authentication, Firestore, App Check en Hosting: optionele Familieplanning-aanmelding, opslag en overdracht van gedeelde gegevens, misbruikpreventie, uitnodigingspagina en accountverwijderingspagina
 - Google User Messaging Platform: advertentietoestemming en privacykeuzes
 - agenda-aanbieder van het apparaat: afspraken lezen of schrijven uitsluitend voor uw gekozen externe-agendafunctie
+- MET Norway (Locationforecast 2.0): alleen wanneer u weerweergave inschakelt en een stad kiest, worden de vaste coördinaten van de gekozen stad, app-identificatie/versie/openbaar contact en uw IP-adres naar servers in Oslo (Noorwegen) gestuurd; apparaatlocatie, dienstroosters, notities, accounts en advertentie-ID's worden niet verzonden
 
 Elke aanbieder verwerkt gegevens volgens het eigen privacybeleid en de eigen voorwaarden.
 
 - Google-privacybeleid: https://policies.google.com/privacy
 - Google-advertentie-informatie: https://policies.google.com/technologies/ads
 - Firebase-privacy en beveiliging: https://firebase.google.com/support/privacy
+- Privacybeleid van MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Bewaring en verwijdering
 
@@ -224,6 +228,7 @@ U kunt gegevens en machtigingen beheren door:
 - App-gegevens te verwijderen door de App te verwijderen
 - verbonden gegevens via Google-account-, Google Drive- en agendatools te beheren
 - gedeelde Familieplanning-velden te wijzigen, relaties te verwijderen en deelaccount en servergegevens in de App of op de verwijderingswebsite te wissen
+- weerweergave uitschakelen in Kalenderinstellingen om externe aanvragen te stoppen en de weercache verwijderen via app-reset of gegevens wissen (de instelling en gekozen stad kunnen in back-ups worden opgenomen, maar de tijdelijke cache wordt uitgesloten)
 
 ## 13. Wijzigingen in dit beleid
 

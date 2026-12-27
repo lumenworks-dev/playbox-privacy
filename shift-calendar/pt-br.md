@@ -63,6 +63,7 @@ Para fornecer os recursos do Aplicativo, as seguintes informações podem ser ar
 - número de partidas, pontuações, recordes, progresso e configurações de áudio dos minijogos
 - status e data de vencimento dos benefícios de remoção de anúncios
 - estado interno usado para determinar intervalos de anúncios intersticiais e benefícios de anúncios recompensados
+- preferência opcional de exibição do clima no calendário, cidade selecionada e cache de previsão de curto prazo
 
 Ao ativar a Agenda Familiar, o Firebase poderá armazenar identificadores de usuário, relações e convites, política e revisão de compartilhamento, fuso horário e horários de sincronização; além de datas, tipos, ordem, cores e horários de turnos, categorias e quantidades de presença e dados de horas extras que você escolher compartilhar. O Firebase App Check também poderá tratar informações técnicas de integridade do aplicativo e do dispositivo para prevenir abusos. Notas, salários, estimativas de pagamento, valores por hora, saldos de presença e conteúdo original de calendários externos não são enviados. Os documentos de relação não armazenam e-mail nem URL de foto.
 
@@ -83,6 +84,7 @@ O Aplicativo trata as informações descritas acima para:
 - aplicar configurações de recursos e políticas de funcionamento
 - prevenir erros e manter a estabilidade do serviço
 - compartilhar dados selecionados da agenda, mostrar agendas recebidas e gerenciar convites, relações e exclusão da conta
+- exibir previsões do tempo de curto prazo para a cidade escolhida pelo usuário
 
 ## 3. Permissões do Aplicativo
 
@@ -166,12 +168,14 @@ O Aplicativo pode usar os seguintes serviços de terceiros:
 - Firebase Authentication, Firestore, App Check e Hosting: login opcional da Agenda Familiar, armazenamento e transferência de dados compartilhados, prevenção de abusos, convites e página de exclusão de conta
 - Google User Messaging Platform: gerenciamento do consentimento de publicidade e das opções de privacidade
 - provedor de calendário do dispositivo: leitura ou gravação de eventos somente para o recurso opcional de calendário externo
+- MET Norway (Locationforecast 2.0): somente quando você ativa o clima no calendário e escolhe uma cidade, as coordenadas fixas da cidade escolhida, o identificador/versão/contato público do app e seu endereço IP são enviados a servidores em Oslo, Noruega; localização do aparelho, escalas, notas, contas e IDs de publicidade não são enviados
 
 Cada fornecedor trata informações de acordo com sua própria política de privacidade e seus termos.
 
 - Política de Privacidade do Google: https://policies.google.com/privacy
 - Informações sobre publicidade do Google: https://policies.google.com/technologies/ads
 - Informações sobre privacidade e segurança do Firebase: https://firebase.google.com/support/privacy
+- Política de privacidade do MET Norway: https://www.met.no/en/About-us/privacy
 
 ## 9. Retenção e exclusão
 
@@ -217,6 +221,7 @@ Você pode gerenciar seus dados e permissões das seguintes formas:
 - excluir os dados do Aplicativo ao desinstalá-lo
 - gerenciar dados conectados pelas ferramentas da conta do Google, do Google Drive e do calendário externo
 - alterar os campos compartilhados, remover relações e excluir a conta e os dados do servidor da Agenda Familiar no Aplicativo ou na página web de exclusão
+- desativar a exibição do clima nas Configurações do calendário para interromper consultas externas e redefinir ou limpar dados do app para remover o cache de previsão (a opção e a cidade escolhida podem constar no backup, mas o cache temporário é excluído)
 
 Nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD), você pode solicitar informações sobre o tratamento de dados pessoais que a LumenWorks controle, incluindo confirmação da existência de tratamento, acesso, correção de dados incompletos, inexatos ou desatualizados e, quando aplicável, anonimização, bloqueio, eliminação, portabilidade, informações sobre compartilhamento e revogação do consentimento. Para exercer esses direitos ou fazer uma solicitação de privacidade, entre em contato pelo e-mail indicado na seção 14. Pedidos relativos aos serviços de terceiros também podem exigir o uso dos canais próprios desses fornecedores.
 
